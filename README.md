@@ -1,25 +1,16 @@
- <!-- Animated Neon Wave Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,35:312E81,70:4F46E5,100:10B981&height=200&section=header&text=SOURA%20JAHAN&fontSize=56&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20Enterprise%20System%20Architect&descAlignY=64&descSize=17" width="100%" />
+ <div align="center">
+  <h1>⚡ Soura Jahan</h1>
+  <h3>Full-Stack Engineer • Enterprise System Architect</h3>
+  <p><i>"Code is cheap; architecture is expensive."</i></p>
+
+  <p>
+    <a href="https://www.linkedin.com/in/soura-jahan"><b>LinkedIn</b></a> •
+    <a href="mailto:soura2002jahan@gmail.com"><b>Email</b></a> •
+    <a href="https://github.com/sourajahan/OmniChain-FullStack-Roadmap"><b>Flagship: OmniChain v2.0.0</b></a>
+  </p>
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=34D399&center=true&vCenter=true&width=720&lines=Building+Hyperscale+%26+Event-Driven+Systems+%E2%9A%A1;From+ACID+Engines+to+Multi-Region+Kubernetes+%F0%9F%9A%80;Code+is+cheap%3B+architecture+is+expensive.+%F0%9F%8F%9B%EF%B8%8F" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/soura-jahan">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:soura2002jahan@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/sourajahan/OmniChain-FullStack-Roadmap">
-    <img src="https://img.shields.io/badge/Flagship-OmniChain_v2.0.0-10B981?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</div>
-
-<br/>
+---
 
 ```yaml
 # architect.yml — System Profile
@@ -33,3 +24,44 @@ current_focus:
   - "Cloud-Native Infrastructure (Kubernetes HPA, Multi-Region Zero-Downtime)"
   - "AI Vector Search & Full-Stack Observability (Prometheus, Grafana, OTel)"
   - "Enterprise Ecosystems (SAP, Salesforce, AWS)"
+```
+
+---
+
+### 🏆 Featured Engineering Works
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h4 align="center">⚡ OmniChain Platform</h4>
+      <p align="center"><code>Release v2.0.0 • Flagship</code></p>
+      <p>End-to-end <b>8-module Full-Stack &amp; Hyperscale</b> commerce and cloud logistics platform: FastAPI, React, Redis DLQ, Distributed Sagas, Kafka, AI Vector Search &amp; Multi-Region K8s.</p>
+      <p align="center"><a href="https://github.com/sourajahan/OmniChain-FullStack-Roadmap"><b>Explore Repo →</b></a></p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4 align="center">🏛️ System Architecture</h4>
+      <p align="center"><code>52-Step Roadmap</code></p>
+      <p>Comprehensive engineering knowledge base covering core system design principles, distributed patterns, scalability tradeoffs, and production architecture fundamentals.</p>
+      <p align="center"><a href="https://github.com/sourajahan/Enterprise-System-Architecture"><b>Explore Repo →</b></a></p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h4 align="center">📘 Architecture Playbook</h4>
+      <p align="center"><code>85-Step Roadmap</code></p>
+      <p>Deep-dive enterprise playbook documenting large-scale system integrations, cloud-native workflows, and enterprise ecosystem patterns across modern stacks.</p>
+      <p align="center"><a href="https://github.com/sourajahan/Architecture-Playbook"><b>Explore Repo →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Engineering Arsenal
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend & Languages** | `Python` · `FastAPI` · `Go` · `Java` |
+| **Frontend** | `React` · `TypeScript` · `Tailwind CSS` |
+| **Data & Messaging** | `PostgreSQL` · `Redis (Cache, Queue, DLQ)` · `Apache Kafka (KRaft)` |
+| **Cloud & DevOps** | `AWS` · `Docker` · `Kubernetes (HPA, Multi-Region)` · `Nginx` · `GitHub Actions` |
+| **Observability & AI** | `Prometheus` · `Grafana` · `OpenTelemetry` · `AI Vector Search` · `Distributed Sagas` |
+| **Enterprise** | `SAP` · `Salesforce` |
